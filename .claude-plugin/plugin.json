@@ -1,0 +1,8 @@
+{
+  "name": "ralph-wiggums-jr",
+  "description": "Fork of Ralph Wiggum - continuous self-referential AI loops for iterative development. Run Claude in a while-true loop with the same prompt until task completion.",
+  "author": {
+    "name": "kitaekatt",
+    "email": "kitaekatt@github.com"
+  }
+}
